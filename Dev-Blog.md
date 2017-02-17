@@ -1,6 +1,6 @@
 
 ## Post Title Here!
-**Friday 17th, February 2017**
+**Friday 17th, February 2017**  
 Blog info  
 `code`  
 `code`  
